@@ -1,0 +1,11 @@
+{
+  "name": "agent-tool-eval",
+  "version": "1.0.0",
+  "description": "Does a calculator tool make an LLM better at GSM8K math, and do weaker models actually use it? A reproducible plain-CoT vs ReAct-agent comparison across Llama 3B / 8B / 70B.",
+  "type": "module",
+  "scripts": {
+    "reproduce": "node reproduce.mjs"
+  },
+  "license": "MIT",
+  "author": "Karim Semaan"
+}
